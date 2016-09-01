@@ -8,5 +8,6 @@ location can be shared with friends and group.
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab1/Documentation/Increment1.PNG)
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab1/Documentation/Increment2.PNG)
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab1/Documentation/Increment3.PNG)
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab1/Documentation/Analytics%20Graph.PNG)
 
 
