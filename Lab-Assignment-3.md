@@ -2,6 +2,7 @@ Google Sign-in
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab3/Documentation/login.PNG)
 Google Sign-in home page
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab3/Documentation/login%20page.PNG)
+Mashup google Knowledge graph search API
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab3/Documentation/index.PNG)
 Google Knowledge Grapd search API
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab3/Documentation/Google%20Knowledge%20Graph%20Search%20API.PNG)
