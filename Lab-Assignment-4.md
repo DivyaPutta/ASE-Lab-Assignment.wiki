@@ -6,7 +6,7 @@ Run in Virtual Device
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab4/Documentation/Run%20with%20New%20virtual%20Device.PNG)
 
-Run in my Android Device
+Run with my Android Device
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab4/Documentation/Running%20with%20My%20Device.PNG)
 
@@ -28,8 +28,7 @@ Login Page in My Device
 
 4)Login Page with Wrong Credentials
 
-https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab4/Documentation/Login%20with%20Wrong%20Credentials.PNG
-
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab4/Documentation/Login%20with%20Wrong%20Credentials.PNG)
 5)Selecting City after Successfully Logged In
 
 i)In Virtual Device
