@@ -29,19 +29,14 @@ Login Page in My Device
 4)Login Page with Wrong Credentials
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab4/Documentation/Login%20with%20Wrong%20Credentials.PNG)
+
 5)Selecting City after Successfully Logged In
 
 i)In Virtual Device
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab4/Documentation/Selecting%20city%20to%20get%20Weather%20Details.PNG)
 
-ii)In My Device
-
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab4/Documentation/Editing%20with%20City.png)
-
 6)Getting Given City Weather Details
-
-i)In Virtual Device
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab4/Documentation/Getting%20Weather%20Details.PNG)
 
