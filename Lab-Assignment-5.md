@@ -36,5 +36,9 @@ Getting Chart Statistics
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Chart%20statistics.PNG)
 
+Test Cases
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Test%20Cases.png)
+
 
 
