@@ -10,6 +10,14 @@ Displaying App Icon(NewApp)
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/NewApp%20Icon.png)
 
+Registration Form:
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registration%20Page.PNG)
+
+Registration Form displaying errors for not giving any details
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registration%20form%20without%20filling.PNG)
+
 Login Page:
 
 In Web
@@ -19,14 +27,6 @@ In Web
 In Android Device
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Login%20Page%20in%20Android%20Device.PNG)
-
-Registration Form:
-
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registration%20Page.PNG)
-
-Registration Form displaying errors for not giving any details
-
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registration%20form%20without%20filling.PNG)
 
 Chart and Image API Mashup:
 
