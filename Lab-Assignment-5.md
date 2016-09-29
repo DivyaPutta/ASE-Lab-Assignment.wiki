@@ -20,11 +20,11 @@ In Android Device
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Login%20Page%20in%20Android%20Device.PNG)
 
-Registration Page:
+Registration Form:
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registration%20Page.PNG)
 
-Registration page displaying errors for not giving any details
+Registration Form displaying errors for not giving any details
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registration%20form%20without%20filling.PNG)
 
