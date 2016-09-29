@@ -22,7 +22,7 @@ In Android Device
 
 Registration Page:
 
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registraation%20Page.PNG)
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registration%20Page.PNG)
 
 Registration page displaying errors for not giving any details
 
