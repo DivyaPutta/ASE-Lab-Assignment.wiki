@@ -1,1 +1,37 @@
-Lab 5
+**Lab Assignment 5:**
+
+1)Creating Login Page and Registration Page using Brackets.
+
+2)Creating Mashup for Home Page which will display after Login.
+
+3)Run it with Ionic Framework to get Output.
+
+Displaying App Icon
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/NewApp%20Icon.png)
+
+Login Page:
+
+In Web
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Login%20Page%20web.PNG)
+
+In Android Device
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Login%20Page%20Android.PNG)
+
+Registration Page:
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registraation%20Page.PNG)
+
+Chart and Image API Mashup:
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Chart%20and%20Image%20API.PNG)
+
+Getting Chart Statistics
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Chart%20statistics.PNG)
+
+
+
+
