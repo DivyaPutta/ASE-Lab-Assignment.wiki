@@ -24,6 +24,10 @@ Registration Page:
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Registraation%20Page.PNG)
 
+Registration page displaying errors for not giving any details
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/BranchA/Lab5/Documentation/Registration%20form%20without%20filling.PNG)
+
 Chart and Image API Mashup:
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Chart%20and%20Image%20API.PNG)
