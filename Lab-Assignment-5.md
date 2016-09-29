@@ -30,12 +30,11 @@ Registration page displaying errors for not giving any details
 
 Chart and Image API Mashup:
 
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Chart%20and%20Image%20API.PNG)
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Image%20and%20Chart%20API.PNG)
 
 Getting Chart Statistics
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Chart%20statistics.PNG)
-
 
 
 
