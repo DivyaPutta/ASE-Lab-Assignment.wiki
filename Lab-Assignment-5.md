@@ -18,7 +18,7 @@ In Web
 
 In Android Device
 
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Login%20Page%20Android.PNG)
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Login%20Page%20in%20Android%20Device.PNG)
 
 Registration Page:
 
