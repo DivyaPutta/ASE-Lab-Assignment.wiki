@@ -6,7 +6,7 @@
 
 3)Run it with Ionic Framework to get Output.
 
-Displaying App Icon
+Displaying App Icon(NewApp)
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/NewApp%20Icon.png)
 
