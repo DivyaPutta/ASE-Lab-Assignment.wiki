@@ -32,11 +32,11 @@ Chart and Image API Mashup:
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Image%20and%20Chart%20API.PNG)
 
-Getting Chart Statistics
+Getting Chart Statistics:
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Chart%20statistics.PNG)
 
-Test Cases
+Test Cases:
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab5/Documentation/Test%20Cases.png)
 
