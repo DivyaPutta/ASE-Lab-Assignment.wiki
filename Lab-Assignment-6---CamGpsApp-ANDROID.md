@@ -24,7 +24,7 @@ iii)Filling Details
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab6/Documentation/Filling%20Detalis.png)
 
-iv)Signing up with details
+iv)Clicking on Image Icon , it will capture image and Update it.Signing up with details
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab6/Documentation/Signup%20with%20Details.png)
 
