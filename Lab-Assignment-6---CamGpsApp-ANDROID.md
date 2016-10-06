@@ -32,7 +32,7 @@ v)Displaying Picture and its Location in Google Maps
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab6/Documentation/Displaying%20Picture%20with%20%20Location.png)
 
-**WIREFRAMES : **
+**WIREFRAMES** :
 
 1)Sign_Up Page Wireframe
 
