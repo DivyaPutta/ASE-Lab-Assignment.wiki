@@ -1,8 +1,8 @@
                                        **    LAB ASSIGNMENT 6**
 
 **Name**        : Divya Putta
-**Student Id**  : 16233323
-**Class ID  **  : 38
+**Class Id**    : 16233323
+ 
 
 **What I need to do is**
 
