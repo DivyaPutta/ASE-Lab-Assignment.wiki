@@ -1,4 +1,4 @@
-                                       **    LAB ASSIGNMENT 6**
+                                            **LAB ASSIGNMENT 6**
 
 **Name**        : Divya Putta
 **Class Id**    : 38
