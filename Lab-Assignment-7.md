@@ -44,6 +44,27 @@ uploading photo in Android
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/Upload%20Photo%20android.PNG)
 
+Yslow Performance for Login Page
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/Yslow%20login.PNG)
+
+Yslow Performance Statistics for Login Page
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/yslow%20login%20statistics.PNG)
+
+Yslow Performance for MashUp
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/Api%20Yslow.PNG)
+
+Yslow Performance statistics for MashUp
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/Api%20Yslow%20statistics.PNG)
+
+Test Cases for Login and Signup page
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/test%20cases.PNG)
+
+
 
 
 
