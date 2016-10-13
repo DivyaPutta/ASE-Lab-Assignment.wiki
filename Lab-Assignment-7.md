@@ -30,7 +30,7 @@ Signup page Displaying in Android
 
 Image plugin in web
 
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/Take%20Picture%20Android.PNG)
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/Take%20Picture%20web.PNG)
 
 Image plugin in Android
 
