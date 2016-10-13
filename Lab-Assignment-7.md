@@ -69,6 +69,7 @@ Test Cases for Login and Signup page
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/test%20cases.PNG)
 
 Karma Unit Testing 
+
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/karma%20unit%20testing.PNG)
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/karma%20UT.PNG)
 
