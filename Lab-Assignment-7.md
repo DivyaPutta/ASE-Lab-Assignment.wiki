@@ -1,7 +1,11 @@
 i)Creating Main page which has both Login and Signup Pages.
+
 ii)Used Image Plugin
+
 iii)Creating Mashup which will display after Login.
+
 iv)Run with ionic Framework for getting output.
+
 v)Using Yslow to analyse the performance of htmls
 
 Main Page displaying in web
