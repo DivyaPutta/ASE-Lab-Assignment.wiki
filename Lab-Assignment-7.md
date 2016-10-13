@@ -68,7 +68,7 @@ v)Using Yslow to analyse the performance of htmls
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/test%20cases.PNG)
 
-**Karma Unit Testing **
+**Karma Unit Testing**
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/karma%20unit%20testing.PNG)
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab7/Documentation/karma%20UT.PNG)
