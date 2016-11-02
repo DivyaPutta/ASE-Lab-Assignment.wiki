@@ -13,11 +13,11 @@ Webstorm,Eclipse
 
 **Screenshots:**
 
-Inserting Data into MongoDB
+Creating Data into MongoDB
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab10/Documentation/Inserting%20Data.PNG)
 
-Registering with Details and Displaying it in MongoDB
+Registering and Updating with Details and Displaying it in MongoDB
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab10/Documentation/Registration%20with%20details.PNG)
 
@@ -26,6 +26,10 @@ Registering with Details and Displaying it in MongoDB
 Searching the Data from MongoDB
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab10/Documentation/Searching%20Data%20from%20MongoDB.PNG)
+
+Deleting updated Data from MongoDB
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab10/Documentation/Delete%20with%20ID.PNG)
 
 Home Page Displaying Login,Register,Adding Details,Updating Details,Deleting the updated Data for doing these operations
 
