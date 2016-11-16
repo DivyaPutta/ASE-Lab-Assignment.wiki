@@ -14,16 +14,4 @@ Client.js which started with index.html
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/Running%20client.js%20with%20server.PNG)
 
-Home Page with MashUp after Login
-
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/Displaying%20Map%20and%20Weather%20format%20Without%20giving%20any%20Detials.PNG)
-
-Home Page with Start Point and End Point Details
-
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/Getting%20Maps%20and%20Weather%20details%20for%20given%20Start%20and%20End%20poits.PNG)
-
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/Getting%20map%20and%20weather%20details%20for%20another%20Start%20and%20End%20points.PNG)
-
-
-
 
