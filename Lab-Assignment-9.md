@@ -14,14 +14,6 @@ Client.js which started with index.html
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/Running%20client.js%20with%20server.PNG)
 
-Register or Signup Page to register new user
-
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/SignUp.PNG)
-
-Login Page for which user to login
-
-![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/Login%20with%20Details.PNG)
-
 Home Page with MashUp after Login
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/Displaying%20Map%20and%20Weather%20format%20Without%20giving%20any%20Detials.PNG)
