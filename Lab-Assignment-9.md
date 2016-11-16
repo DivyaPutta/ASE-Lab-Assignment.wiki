@@ -14,4 +14,15 @@ Client.js which started with index.html
 
 ![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/Running%20client.js%20with%20server.PNG)
 
+Running main.js with server
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/main.js%20with%20server.PNG)
+
+Node Chat Mashup 
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/chat.PNG)
+
+Chat Names
+
+![](https://github.com/DivyaPutta/ASE-Lab-Assignment/blob/Branch-A/Lab9/Documentation/chat%20names.PNG)
 
